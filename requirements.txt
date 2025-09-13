@@ -1,0 +1,10 @@
+# 核心依赖
+numpy>=1.21.0
+
+# 注意：项目使用自实现的PLY解析器，仅依赖numpy和Python标准库
+# 无需安装plyfile、scipy或其他第三方PLY处理库
+
+# 可选依赖（用于开发和测试）
+pytest>=6.2.0
+black>=22.0.0
+flake8>=4.0.0
